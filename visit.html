@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Visit & Contact — Afro Baobab Cultural Hub</title>
+<meta name="description" content="Plan your visit to Afro Baobab Cultural Hub in Dubai. Opening hours, location, parking, and how to inquire." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css" />
+<style>
+  .visit-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .visit-col {
+    padding: 48px 40px;
+    border-right: 1px solid var(--line);
+  }
+  .visit-col:last-child { border-right: none; }
+  .visit-col h4 {
+    font-family: var(--font-body);
+    font-size: 11px;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--clay-deep);
+    margin-bottom: 20px;
+    font-weight: 500;
+  }
+  .visit-col p, .visit-col li {
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--ink);
+  }
+  .visit-col ul { list-style: none; padding: 0; }
+  .visit-col a { color: var(--charcoal); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--line-strong); }
+  .visit-col a:hover { text-decoration-color: var(--clay); color: var(--clay-deep); }
+
+  .map {
+    aspect-ratio: 21/9;
+    background: var(--paper);
+    position: relative;
+    overflow: hidden;
+  }
+  .map img {
+    position: absolute;
+    inset: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    filter: grayscale(.3) sepia(.1);
+  }
+  .map-pin {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -100%);
+    width: 64px; height: 64px;
+    border-radius: 50%;
+    background: var(--charcoal);
+    color: var(--ivory);
+    display: grid;
+    place-items: center;
+    font-family: var(--font-display);
+    box-shadow: 0 20px 40px -10px rgba(31,26,20,.6);
+    animation: pinBounce 2s var(--ease) infinite;
+  }
+  @keyframes pinBounce {
+    0%, 100% { transform: translate(-50%, -100%); }
+    50% { transform: translate(-50%, -110%); }
+  }
+  .whatsapp-card {
+    background: var(--moss);
+    color: var(--ivory);
+    padding: 32px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 40px;
+  }
+  .whatsapp-card .icon {
+    width: 48px; height: 48px;
+    border-radius: 50%;
+    background: rgba(252,248,240,.15);
+    display: grid; place-items: center;
+  }
+  @media (max-width: 900px) {
+    .visit-grid { grid-template-columns: 1fr; }
+    .visit-col { border-right: none; border-bottom: 1px solid var(--line); padding: 32px 24px; }
+    .visit-col:last-child { border-bottom: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="loader"><div class="loader-mark">AB</div></div>
+
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark">AB</span><span>Afro Baobab</span></a>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="schools.html">Schools</a>
+    <a href="corporates.html">Corporates</a>
+    <a href="experiences.html">Experiences</a>
+    <a href="whats-on.html">What's On</a>
+    <a href="visit.html">Visit</a>
+    <a href="#inquire" class="btn btn-primary nav-cta">Book / Inquire</a>
+    <button class="menu-toggle" aria-label="Toggle menu"><span></span><span></span></button>
+  </nav>
+</header>
+
+<div class="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="schools.html">Schools</a>
+  <a href="corporates.html">Corporates</a>
+  <a href="experiences.html">Experiences</a>
+  <a href="whats-on.html">What's On</a>
+  <a href="visit.html">Visit</a>
+  <div class="menu-foot"><span>Dubai, UAE</span><span>hello@afrobaobab.ae</span></div>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <div data-reveal>
+      <span class="eyebrow">Visit & Contact</span>
+      <h1 style="margin-top:24px">Come and find us.</h1>
+    </div>
+    <p class="lede" data-reveal data-reveal-delay="1">Plan a visit, book a private experience, or just get in touch. We're easy to reach — and quick to come back to you.</p>
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="map">
+  <img src="https://images.unsplash.com/photo-1583416750470-965b2707b355?auto=format&fit=crop&w=2400&q=80" alt="Dubai location"/>
+  <div class="map-pin">AB</div>
+</section>
+
+<!-- VISIT INFO GRID -->
+<section>
+  <div class="container" style="max-width: 1400px">
+    <div class="visit-grid">
+      <div class="visit-col" data-reveal>
+        <h4>Location</h4>
+        <p>Afro Baobab Cultural Hub<br/>Al Quoz Creative District<br/>Dubai, United Arab Emirates</p>
+        <p style="margin-top:20px"><a href="#">Open in Google Maps →</a></p>
+      </div>
+      <div class="visit-col" data-reveal data-reveal-delay="1">
+        <h4>Opening Hours</h4>
+        <ul>
+          <li>Tuesday — Thursday · 10am — 9pm</li>
+          <li>Friday — Saturday · 10am — 11pm</li>
+          <li>Sunday · 10am — 6pm</li>
+          <li>Monday · Closed (private bookings only)</li>
+        </ul>
+      </div>
+      <div class="visit-col" data-reveal data-reveal-delay="2">
+        <h4>Parking & Access</h4>
+        <p>Complimentary on-site parking. Wheelchair accessible throughout. Family-friendly with quiet rooms available.</p>
+        <p style="margin-top:20px">Nearest metro: Noor Bank Station (12 min by car).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INQUIRY FORM -->
+<section class="section form-section" id="inquire">
+  <div class="container">
+    <div class="form-grid">
+      <div data-reveal>
+        <span class="eyebrow">Get in touch</span>
+        <h2 class="h-section" style="margin-top:24px">Tell us how we can help.</h2>
+        <p class="lede" style="margin-top:20px">Share a few details and we'll route your message to the right team — and come back to you within one working day.</p>
+
+        <div style="margin-top:36px; font-size:14px; color:var(--umber); line-height:1.8">
+          <strong style="color:var(--charcoal); font-family:var(--font-display); font-size:20px; display:block; margin-bottom:12px">Direct lines</strong>
+          General · hello@afrobaobab.ae<br/>
+          Schools · schools@afrobaobab.ae<br/>
+          Corporates · corporates@afrobaobab.ae<br/>
+          Press · press@afrobaobab.ae<br/>
+          Partnerships · partnerships@afrobaobab.ae
+        </div>
+
+        <div class="whatsapp-card">
+          <div class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </div>
+          <h4 style="font-family:var(--font-display); font-size:22px; color:var(--ivory)">WhatsApp us directly</h4>
+          <p style="color:rgba(252,248,240,.85); font-size:14px">For fastest response, message our team on WhatsApp — we usually reply within the hour during opening times.</p>
+          <a class="btn btn-light" style="align-self:flex-start" href="https://wa.me/971500000000">+971 50 000 0000 <span class="arrow">→</span></a>
+        </div>
+      </div>
+
+      <form data-spoof data-reveal data-reveal-delay="1">
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" type="text" required />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" type="email" required />
+        </div>
+        <div class="field">
+          <label for="phone">Phone (optional)</label>
+          <input id="phone" type="tel" />
+        </div>
+        <div class="field">
+          <label for="category">Inquiry type</label>
+          <select id="category">
+            <option>General visit</option>
+            <option>Schools</option>
+            <option>Corporates</option>
+            <option>Private hire</option>
+            <option>Press & media</option>
+            <option>Partnerships</option>
+            <option>Artists & makers</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label for="subject">Subject</label>
+          <input id="subject" type="text" />
+        </div>
+        <div class="field full">
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="Tell us what you'd like to know or arrange."></textarea>
+        </div>
+        <button type="submit">Send message <span class="arrow">→</span></button>
+        <p class="form-note" style="grid-column:span 2; color:var(--clay-deep); opacity:0; transition:opacity .4s; font-size:13px"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="index.html"><span class="brand-mark">AB</span><span style="color:var(--ivory)">Afro Baobab</span></a>
+      <p>A contemporary African cultural hub in Dubai — immersive storytelling, creativity, rhythm, and experiential learning.</p>
+    </div>
+    <div class="footer-col"><h4>Explore</h4><ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="experiences.html">Experiences</a></li>
+      <li><a href="whats-on.html">What's On</a></li>
+      <li><a href="visit.html">Visit</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Inquire</h4><ul>
+      <li><a href="schools.html">For Schools</a></li>
+      <li><a href="corporates.html">For Corporates</a></li>
+      <li><a href="visit.html#inquire">General Inquiry</a></li>
+      <li><a href="visit.html#inquire">Partnerships</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Find Us</h4><ul>
+      <li>Dubai, United Arab Emirates</li>
+      <li><a href="mailto:hello@afrobaobab.ae">hello@afrobaobab.ae</a></li>
+      <li><a href="#">Instagram</a></li>
+      <li><a href="#">LinkedIn</a></li>
+    </ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span data-year></span> Afro Baobab Cultural Hub. All rights reserved.</span>
+    <span>Designed with care · Dubai · Made for human connection.</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

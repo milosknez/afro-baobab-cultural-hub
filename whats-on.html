@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>What's On — Afro Baobab Cultural Hub</title>
+<meta name="description" content="Upcoming exhibitions, workshops, storytelling nights, family programmes and seasonal events at Afro Baobab Cultural Hub, Dubai." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css" />
+<style>
+  .filter-row { display: flex; flex-wrap: wrap; gap: 12px; margin: 48px 0 28px; }
+  .filter-btn {
+    padding: 10px 22px;
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    background: transparent;
+    color: var(--charcoal);
+    font-size: 13px;
+    letter-spacing: .04em;
+    transition: all .3s var(--ease);
+    font-family: inherit;
+  }
+  .filter-btn:hover, .filter-btn.active {
+    background: var(--charcoal);
+    color: var(--ivory);
+    border-color: var(--charcoal);
+  }
+  .event-row {
+    display: grid;
+    grid-template-columns: 120px 1fr 1.5fr auto;
+    gap: 40px;
+    padding: 32px 0;
+    border-bottom: 1px solid var(--line);
+    align-items: center;
+    transition: padding .3s var(--ease), background .3s var(--ease);
+  }
+  .event-row:hover { padding-left: 16px; background: var(--paper); }
+  .event-row .when {
+    font-family: var(--font-display);
+    color: var(--clay-deep);
+    font-size: 14px;
+    letter-spacing: .05em;
+  }
+  .event-row .when .day {
+    display: block;
+    font-size: clamp(28px, 3vw, 44px);
+    color: var(--charcoal);
+    line-height: 1;
+    margin-bottom: 6px;
+    letter-spacing: -.02em;
+  }
+  .event-row .title {
+    font-family: var(--font-display);
+    font-size: clamp(22px, 1.8vw, 28px);
+    line-height: 1.15;
+    margin-bottom: 8px;
+  }
+  .event-row .kind {
+    font-size: 11px;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--clay-deep);
+  }
+  .event-row .desc { color: var(--umber); font-size: 14px; line-height: 1.55; max-width: 50ch; }
+  .event-row .cta {
+    color: var(--charcoal);
+    font-weight: 500;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+  }
+  .event-row .cta:hover { color: var(--clay-deep); }
+  @media (max-width: 900px) {
+    .event-row { grid-template-columns: 1fr; gap: 14px; padding: 24px 0; }
+    .event-row .when .day { font-size: 32px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="loader"><div class="loader-mark">AB</div></div>
+
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark">AB</span><span>Afro Baobab</span></a>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="schools.html">Schools</a>
+    <a href="corporates.html">Corporates</a>
+    <a href="experiences.html">Experiences</a>
+    <a href="whats-on.html">What's On</a>
+    <a href="visit.html">Visit</a>
+    <a href="visit.html#inquire" class="btn btn-primary nav-cta">Book / Inquire</a>
+    <button class="menu-toggle" aria-label="Toggle menu"><span></span><span></span></button>
+  </nav>
+</header>
+
+<div class="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="schools.html">Schools</a>
+  <a href="corporates.html">Corporates</a>
+  <a href="experiences.html">Experiences</a>
+  <a href="whats-on.html">What's On</a>
+  <a href="visit.html">Visit</a>
+  <div class="menu-foot"><span>Dubai, UAE</span><span>hello@afrobaobab.ae</span></div>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <div data-reveal>
+      <span class="eyebrow">What's On</span>
+      <h1 style="margin-top:24px">This season at the hub.</h1>
+    </div>
+    <p class="lede" data-reveal data-reveal-delay="1">A living programme — workshops, performances, storytelling nights, exhibitions and family programmes. Filter by what you're looking for, and we'll show you what's coming.</p>
+  </div>
+</section>
+
+<!-- LISTING -->
+<section class="section">
+  <div class="container">
+
+    <div class="filter-row" data-reveal>
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="exhibition">Exhibitions</button>
+      <button class="filter-btn" data-filter="storytelling">Storytelling</button>
+      <button class="filter-btn" data-filter="workshop">Workshops</button>
+      <button class="filter-btn" data-filter="music">Music & Rhythm</button>
+      <button class="filter-btn" data-filter="family">Family</button>
+    </div>
+
+    <div class="events-list">
+
+      <article class="event-row" data-kind="exhibition" data-reveal>
+        <div class="when">Sep · 2026<span class="day">12</span>Sat · 6pm</div>
+        <div>
+          <span class="kind">Exhibition · Opening</span>
+          <h3 class="title">Soil, Cloth, Sound — Three Material Studies</h3>
+        </div>
+        <p class="desc">A three-room installation exploring African material culture through earth, textile and audio. Opening evening with curators present.</p>
+        <a class="cta" href="#">Details <span class="arrow">→</span></a>
+      </article>
+
+      <article class="event-row" data-kind="storytelling" data-reveal>
+        <div class="when">Sep · 2026<span class="day">19</span>Sat · 7pm</div>
+        <div>
+          <span class="kind">Storytelling Night</span>
+          <h3 class="title">Under the Baobab: Voices from West Africa</h3>
+        </div>
+        <p class="desc">An evening of oral storytelling, accompanied by live kora and percussion. Candle-lit and intimate.</p>
+        <a class="cta" href="#">Book <span class="arrow">→</span></a>
+      </article>
+
+      <article class="event-row" data-kind="workshop" data-reveal>
+        <div class="when">Sep · 2026<span class="day">26</span>Sat · 11am</div>
+        <div>
+          <span class="kind">Workshop · Ceramic</span>
+          <h3 class="title">Earth & Hand: A Ceramic Studio Day</h3>
+        </div>
+        <p class="desc">A full-day clay studio led by a working East African ceramicist. All materials provided. No experience needed.</p>
+        <a class="cta" href="#">Book <span class="arrow">→</span></a>
+      </article>
+
+      <article class="event-row" data-kind="music" data-reveal>
+        <div class="when">Oct · 2026<span class="day">03</span>Sat · 10am</div>
+        <div>
+          <span class="kind">Rhythm Lab · Weekly</span>
+          <h3 class="title">A Drumming Circle for All Ages</h3>
+        </div>
+        <p class="desc">A guided drumming circle exploring rhythm, listening, and collective participation. Drop-in welcome.</p>
+        <a class="cta" href="#">Drop in <span class="arrow">→</span></a>
+      </article>
+
+      <article class="event-row" data-kind="family" data-reveal>
+        <div class="when">Oct · 2026<span class="day">10</span>Sun · 10am</div>
+        <div>
+          <span class="kind">Family Afternoon</span>
+          <h3 class="title">Storytelling Brunch for Families</h3>
+        </div>
+        <p class="desc">A late brunch followed by live family storytelling — designed so adults and children can be present together.</p>
+        <a class="cta" href="#">Book <span class="arrow">→</span></a>
+      </article>
+
+      <article class="event-row" data-kind="exhibition" data-reveal>
+        <div class="when">Oct · 2026<span class="day">15</span>Fri · 8pm</div>
+        <div>
+          <span class="kind">Exhibition · Late</span>
+          <h3 class="title">Late Night Gallery — Voices of the Sahel</h3>
+        </div>
+        <p class="desc">An after-hours opening of the gallery with live music, slow drinks and curator-led walks.</p>
+        <a class="cta" href="#">Reserve <span class="arrow">→</span></a>
+      </article>
+
+      <article class="event-row" data-kind="workshop" data-reveal>
+        <div class="when">Oct · 2026<span class="day">22</span>Fri · 6pm</div>
+        <div>
+          <span class="kind">Workshop · Print</span>
+          <h3 class="title">Block Printing: An Evening Studio</h3>
+        </div>
+        <p class="desc">A two-hour evening printmaking workshop guided by a contemporary textile artist. Materials included.</p>
+        <a class="cta" href="#">Book <span class="arrow">→</span></a>
+      </article>
+
+      <article class="event-row" data-kind="storytelling" data-reveal>
+        <div class="when">Nov · 2026<span class="day">02</span>Sun · 4pm</div>
+        <div>
+          <span class="kind">Story Salon</span>
+          <h3 class="title">Story Salon: Women of Migration</h3>
+        </div>
+        <p class="desc">An afternoon listening session, followed by an open conversation with two contemporary writers.</p>
+        <a class="cta" href="#">RSVP <span class="arrow">→</span></a>
+      </article>
+
+      <article class="event-row" data-kind="music" data-reveal>
+        <div class="when">Nov · 2026<span class="day">14</span>Fri · 8pm</div>
+        <div>
+          <span class="kind">Live Music · Evening</span>
+          <h3 class="title">Mbira & Ngoma: A Sound Evening</h3>
+        </div>
+        <p class="desc">A two-set evening built around mbira and ngoma traditions, performed live in the gathering room.</p>
+        <a class="cta" href="#">Reserve <span class="arrow">→</span></a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="section newsletter">
+  <div class="container">
+    <div class="newsletter-grid">
+      <div data-reveal>
+        <span class="eyebrow">Programme alerts</span>
+        <h2 class="h-section" style="margin-top:24px">Never miss an opening.</h2>
+        <p class="lede" style="margin-top:20px">Get a monthly programme email — exhibition openings, workshop drops, evening events, and the things we usually keep just for friends.</p>
+      </div>
+      <form class="newsletter-form" data-spoof data-reveal data-reveal-delay="1">
+        <div class="input-group"><input type="email" placeholder="Your email" required /><button type="submit">Subscribe</button></div>
+        <p class="form-note" style="color:var(--gold); opacity:0; transition:opacity .4s; font-size:13px"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="index.html"><span class="brand-mark">AB</span><span style="color:var(--ivory)">Afro Baobab</span></a>
+      <p>A contemporary African cultural hub in Dubai — immersive storytelling, creativity, rhythm, and experiential learning.</p>
+    </div>
+    <div class="footer-col"><h4>Explore</h4><ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="experiences.html">Experiences</a></li>
+      <li><a href="whats-on.html">What's On</a></li>
+      <li><a href="visit.html">Visit</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Inquire</h4><ul>
+      <li><a href="schools.html">For Schools</a></li>
+      <li><a href="corporates.html">For Corporates</a></li>
+      <li><a href="visit.html#inquire">General Inquiry</a></li>
+      <li><a href="visit.html#inquire">Partnerships</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Find Us</h4><ul>
+      <li>Dubai, United Arab Emirates</li>
+      <li><a href="mailto:hello@afrobaobab.ae">hello@afrobaobab.ae</a></li>
+      <li><a href="#">Instagram</a></li>
+      <li><a href="#">LinkedIn</a></li>
+    </ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span data-year></span> Afro Baobab Cultural Hub. All rights reserved.</span>
+    <span>Designed with care · Dubai · Made for human connection.</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  // Simple filter
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const k = btn.dataset.filter;
+      document.querySelectorAll('.event-row').forEach(row => {
+        const show = k === 'all' || row.dataset.kind === k;
+        row.style.display = show ? '' : 'none';
+      });
+    });
+  });
+</script>
+</body>
+</html>

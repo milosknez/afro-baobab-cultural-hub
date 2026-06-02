@@ -68,9 +68,46 @@
   </div>
 </section>
 
-<!-- IMAGE BREAK -->
-<section style="aspect-ratio: 21/9; position: relative; overflow: hidden">
-  <img src="https://images.unsplash.com/photo-1547036967-23d11aacaee0?auto=format&fit=crop&w=2400&q=80" alt="Cultural space" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover"/>
+<!-- IMAGE BREAK — SVG banner, same language as the hero -->
+<section class="about-banner" aria-hidden="true">
+  <svg viewBox="0 0 1600 600" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <radialGradient id="sky2" cx="50%" cy="38%" r="80%">
+        <stop offset="0%"   stop-color="#E8A06A"/>
+        <stop offset="35%"  stop-color="#C66B3D"/>
+        <stop offset="70%"  stop-color="#8E3F1F"/>
+        <stop offset="100%" stop-color="#2A1F13"/>
+      </radialGradient>
+      <radialGradient id="sun2" cx="50%" cy="50%" r="50%">
+        <stop offset="0%"  stop-color="#FFE3B8" stop-opacity=".95"/>
+        <stop offset="100%" stop-color="#F5C58A" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect width="1600" height="600" fill="url(#sky2)"/>
+    <circle cx="800" cy="250" r="220" fill="url(#sun2)"/>
+    <circle cx="800" cy="250" r="65" fill="#FFEBC9" opacity=".85"/>
+    <!-- Distant horizon -->
+    <rect x="0" y="430" width="1600" height="2" fill="#FCF8F0" opacity=".18"/>
+    <!-- Trio of baobabs across horizon -->
+    <g fill="#1F1A14">
+      <ellipse cx="280" cy="380" rx="85" ry="36"/>
+      <path d="M255 600 L262 460 Q262 440 275 432 L275 420 Q275 412 282 412 Q290 412 290 420 L290 432 Q303 440 298 470 L308 600 Z"/>
+    </g>
+    <g fill="#1F1A14">
+      <ellipse cx="800" cy="350" rx="200" ry="65"/>
+      <ellipse cx="710" cy="335" rx="80" ry="48"/>
+      <ellipse cx="890" cy="335" rx="80" ry="48"/>
+      <path d="M745 600 L760 430 Q762 405 790 395 Q800 388 800 378 L800 365 Q800 350 815 350 Q830 350 830 365 L830 378 Q830 388 840 395 Q866 405 855 445 L860 600 Z"/>
+    </g>
+    <g fill="#1F1A14">
+      <ellipse cx="1320" cy="390" rx="95" ry="40"/>
+      <ellipse cx="1265" cy="380" rx="42" ry="28"/>
+      <ellipse cx="1375" cy="380" rx="42" ry="28"/>
+      <path d="M1295 600 L1305 460 Q1305 440 1320 432 L1320 420 Q1320 412 1328 412 Q1336 412 1336 420 L1336 432 Q1351 440 1346 470 L1352 600 Z"/>
+    </g>
+    <!-- Ground -->
+    <rect x="0" y="520" width="1600" height="80" fill="#1F1A14"/>
+  </svg>
 </section>
 
 <!-- MISSION / VISION -->
@@ -128,7 +165,7 @@
 <!-- TIMELINE / SPLIT -->
 <section class="split">
   <div class="split-media" data-reveal>
-    <img src="https://images.unsplash.com/photo-1542736143-29a8eaadbf45?auto=format&fit=crop&w=1400&q=80" alt="Founder portrait"/>
+    <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=1400&q=80" alt="A moment of movement in the hub"/>
   </div>
   <div class="split-body" data-reveal data-reveal-delay="1">
     <span class="eyebrow">Founder Note</span>

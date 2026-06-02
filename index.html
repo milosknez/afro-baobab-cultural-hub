@@ -56,9 +56,77 @@
 <!-- ============================================================
      HERO
      ============================================================ -->
-<section class="hero">
-  <div class="hero-media">
-    <img src="https://images.unsplash.com/photo-1567526582617-86df93b25b91?auto=format&fit=crop&w=2400&q=80" alt="Contemporary African cultural space" loading="eager" />
+<section class="hero hero-art">
+  <div class="hero-art-bg">
+    <!-- Layered SVG composition: warm gradient sky + baobab silhouette + sun -->
+    <svg class="hero-svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <radialGradient id="sky" cx="50%" cy="38%" r="80%">
+          <stop offset="0%"   stop-color="#E8A06A"/>
+          <stop offset="25%"  stop-color="#C66B3D"/>
+          <stop offset="55%"  stop-color="#8E3F1F"/>
+          <stop offset="85%"  stop-color="#3C2716"/>
+          <stop offset="100%" stop-color="#1F1A14"/>
+        </radialGradient>
+        <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+          <stop offset="0%"  stop-color="#FFE3B8" stop-opacity=".95"/>
+          <stop offset="55%" stop-color="#F5C58A" stop-opacity=".55"/>
+          <stop offset="100%" stop-color="#F5C58A" stop-opacity="0"/>
+        </radialGradient>
+        <filter id="grain">
+          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+          <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .35 0"/>
+        </filter>
+      </defs>
+
+      <!-- Sky -->
+      <rect width="1600" height="900" fill="url(#sky)"/>
+
+      <!-- Soft sun glow -->
+      <circle cx="1100" cy="360" r="320" fill="url(#sun)"/>
+      <circle cx="1100" cy="360" r="98" fill="#FFEBC9" opacity=".85"/>
+
+      <!-- Distant horizon strip -->
+      <rect x="0" y="640" width="1600" height="3" fill="#FCF8F0" opacity=".18"/>
+
+      <!-- Baobab silhouettes — abstract, layered -->
+      <!-- Right far baobab -->
+      <g fill="#1F1A14" opacity=".62">
+        <path d="M1380 900 L1380 540 Q1378 510 1395 495 Q1410 478 1402 458 Q1420 462 1428 448 Q1444 458 1450 442 Q1468 446 1472 432 Q1490 446 1505 438 Q1500 458 1518 462 Q1505 478 1518 488 Q1500 498 1510 510 Q1492 510 1488 522 Q1492 540 1488 555 L1488 900 Z"/>
+      </g>
+      <!-- Center hero baobab — large, abstract, with broad canopy -->
+      <g fill="#1F1A14">
+        <!-- Canopy: layered organic blobs -->
+        <ellipse cx="640" cy="380" rx="280" ry="120"/>
+        <ellipse cx="540" cy="350" rx="120" ry="80"/>
+        <ellipse cx="740" cy="345" rx="140" ry="90"/>
+        <ellipse cx="640" cy="320" rx="180" ry="70"/>
+        <ellipse cx="450" cy="395" rx="80" ry="55"/>
+        <ellipse cx="830" cy="395" rx="80" ry="55"/>
+        <!-- Trunk -->
+        <path d="M560 900 L575 600 Q578 535 615 510 Q645 490 645 470 L645 440 Q645 420 660 415 Q680 412 690 425 Q700 440 700 470 Q700 495 720 510 Q758 535 718 615 L720 900 Z"/>
+        <!-- Lower branches -->
+        <path d="M580 605 Q540 595 510 605 Q525 615 545 615 Q570 615 580 610 Z"/>
+        <path d="M712 605 Q752 595 782 605 Q767 615 747 615 Q722 615 712 610 Z"/>
+      </g>
+      <!-- Left smaller baobab -->
+      <g fill="#1F1A14" opacity=".78">
+        <ellipse cx="210" cy="500" rx="110" ry="55"/>
+        <ellipse cx="160" cy="490" rx="55" ry="38"/>
+        <ellipse cx="260" cy="490" rx="55" ry="38"/>
+        <path d="M180 900 L188 620 Q188 590 205 580 Q215 575 215 565 L215 555 Q215 540 222 540 Q232 540 232 555 L232 565 Q232 575 242 580 Q259 590 252 625 L260 900 Z"/>
+      </g>
+
+      <!-- Foreground earth strip -->
+      <rect x="0" y="780" width="1600" height="120" fill="#1F1A14"/>
+      <rect x="0" y="772" width="1600" height="14" fill="#2A1F13"/>
+
+      <!-- Grain overlay -->
+      <rect width="1600" height="900" filter="url(#grain)" opacity=".5"/>
+    </svg>
+
+    <!-- Tonal vignette so type reads -->
+    <div class="hero-art-veil"></div>
   </div>
 
   <div class="hero-inner">
